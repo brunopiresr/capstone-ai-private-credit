@@ -1,0 +1,27 @@
+.env
+.logfire/
+/homework/monitoring/runtime/
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+/data/cache/
+/data/runtime/
+
+# Evaluation outputs; keep code, cases and prepared inputs versioned.
+/homework/evaluation/*/runs/
+/homework/evaluation/*/data/html/*.cleaned.html
+/data/evaluation/agent_scenarios/results/*/inputs/
+/data/evaluation/agent_scenarios/results/*/cases/*/runtime/
+# Exploratory failed schema capture: retain locally; version its manifest and summary.
+/data/evaluation/agent_scenarios/results/2026-11-09-q2/cases/
+/data/evaluation/agent_scenarios/results/2026-11-09-poc-smoke/cases/
+/data/evaluation/agent_scenarios/results/2026-11-09-poc-smoke-v2/cases/
+data/app/credit_monitoring_dataset_bundle_fixed.zip
+data/app/README_DATA_PACKAGE.md
